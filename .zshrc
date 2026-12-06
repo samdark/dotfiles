@@ -1,7 +1,7 @@
 # Initialize https://starship.rs/
 eval "$(starship init zsh)"
 
-alias ls="ls --color=auto"
-alias ll='ls -alF'
-alias la='ls -A'
-alias l='ls -CF'
+alias ls='eza -A --icons'
+alias ll='eza -al --icons'
+alias la='eza -A --icons'
+alias l='eza --icons'
